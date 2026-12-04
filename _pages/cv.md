@@ -24,7 +24,7 @@ Led end-to-end AI project development and delivery with a cross-functional team 
 - **AI-based discovery:** Derived closed-form analytical models predicting stimulation fluid entry points from water-hammer signals, enabling real-time precise stimulation operations.
 - **AI on NPUs:** Achieved first-ever real-time inversion of subsurface measurements on 8-bit integer NPUs for next-generation in-situ decision-making.
 - **Physics-based well selection:** Built a calibrated [coiled-tubing reach model](/projects/open-hole-reach-well-selection/) that predicts the percentage of open hole reached (%OH) within 2.3 percentage points (mean absolute error) of a commercial simulator on held-out wells, screening a 500-well field in minutes and choosing the simplest tool configuration for each well.
-- **Data-center thermal modeling:** Developed a verified [3D finite-volume thermal model of liquid- and air-cooled GPU racks](/projects/gpu-rack-thermal-modeling/) (72 GPUs, hybrid direct-to-chip cooling), with closed-form design formulae that rank the cooling levers and set provisional targets for staying below 100 °C.
+- **Data-center thermal modeling:** Developed a verified [3D finite-volume thermal model of liquid- and air-cooled GPU racks](/projects/gpu-rack-thermal-modeling/) (72 GPUs, hybrid direct-to-chip cooling), verified against the MATLAB PDE Toolbox and exact benchmark solutions.
 <!-- - **Transformers and diffusion models:** Applying novel architectures to real-time processing of [3D inversions of ultra-deep resistivity measurements](/projects/udar-3d-inversion/). -->
 
 ### Principal Scientist, Schlumberger-Doll Research
